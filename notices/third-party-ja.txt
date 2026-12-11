@@ -10,6 +10,32 @@ LSPosed contributors
 Apache License 2.0
 https://github.com/LSPosed/AndroidHiddenApiBypass
 
+AndroidX Media 1.8.0 / Core / Lifecycle / VersionedParcelable / Annotation などの実行時依存
+The Android Open Source Project
+Apache License 2.0
+https://developer.android.com/jetpack/androidx/releases/media
+https://developer.android.com/jetpack/androidx/releases/core
+
+Kotlin Standard Library 2.1.20 / JetBrains Annotations
+Copyright JetBrains s.r.o. and Kotlin Programming Language contributors
+Apache License 2.0
+https://github.com/JetBrains/kotlin
+
+Guava ListenableFuture 1.0
+Copyright Google LLC
+Apache License 2.0
+https://github.com/google/guava
+
+JSpecify 1.0.0
+Copyright The JSpecify Authors
+Apache License 2.0
+https://github.com/jspecify/jspecify
+
 ライブラリの実装を改変せず依存関係として使用しています。ライセンス本文はこの画面の下に収録しています。アプリの利用条件とは別に、各ライブラリのライセンスが適用されます。
 
 Gradle、JUnit、Robolectricは開発時に使用するツールで、アプリの機能として同梱していません。開発時の説明とライセンスは作者用プロジェクトに収録しています。
+
+共同開発
+
+Codec Panel共同開発・Recable EQ開発：Rano（X: @Rano4423）
+Codec Panelは共同開発のアプリです。搭載するRecable EQはRanoさんが開発したもので、提供されたコードおよびプリセットを使用しています。
